@@ -1,0 +1,91 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #26262c;
+  --ink-soft: #474653;
+  --ink-muted: #6b6a7b;
+  --ink-disabled: #adacb9;
+  --line: #e4e4e8;
+  --surface: #ffffff;
+  --surface-section: #efeff1;
+  --surface-card: #faf9fa;
+  --brand-green: #3aa55d;
+  --danger-red: #ff6767;
+  --link: #678aff;
+  --accent: #f97316;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  color: var(--ink);
+  font-family: "Pretendard Variable", "Pretendard", -apple-system,
+    BlinkMacSystemFont, system-ui, "Noto Sans KR", "Apple SD Gothic Neo",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #e9ebef;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* 모바일 퍼스트 앱 컨테이너 */
+.app-shell {
+  max-width: 480px;
+  margin: 0 auto;
+  background: var(--surface);
+  min-height: 100dvh;
+  position: relative;
+}
+
+/* 스크롤바 숨김 */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* 공지 롤링 */
+@keyframes notice-roll {
+  0%,
+  45% {
+    transform: translateY(0);
+  }
+  50%,
+  95% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(-200%);
+  }
+}
+
+.notice-roll-track {
+  animation: notice-roll 8s infinite;
+}
+
+/* 가로 드래그 스크롤 커서 */
+.drag-row {
+  cursor: grab;
+}
+.drag-row:active {
+  cursor: grabbing;
+}
