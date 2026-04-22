@@ -36,6 +36,7 @@ test-results/
 playwright-report/
 *.png
 !src/**/*.png
+!public/**/*.png
 
 # omc / claude / bkit local state
 .omc/
